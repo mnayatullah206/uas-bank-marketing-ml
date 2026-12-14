@@ -1,0 +1,10 @@
+,train,test
+n,32950.0,8238.0
+positive_rate,0.0637,0.3083
+poutcome=success,0.0051,0.1463
+poutcome=failure,0.0639,0.2604
+pdays tercatat (!=999),0.0053,0.1628
+contact=cellular,0.5736,0.8795
+usia 60+,0.0105,0.1027
+job=student/retired,0.0406,0.1527
+euribor3m rata-rata,4.269,1.0307

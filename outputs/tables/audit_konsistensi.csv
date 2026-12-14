@@ -1,0 +1,8 @@
+aturan,jumlah_baris
+"pdays=999 tetapi previous>0 (ada kontak lalu, tanggal tidak tercatat)",4110
+pdays=999 tetapi poutcome='failure',4110
+pdays!=999 tetapi poutcome='nonexistent',0
+previous=0 tetapi poutcome!='nonexistent',0
+duration=0 (panggilan tanpa durasi),4
+baris duplikat penuh (21 kolom),12
+age di luar 18-100,5

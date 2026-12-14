@@ -1,0 +1,4 @@
+,n,base_rate,pr_auc,roc_auc,recall_at_20,precision_at_20
+semua test,8238.0,0.3083,0.4955,0.7002,0.3626,0.5589
+tanpa poutcome=success,7033.0,0.243,0.3417,0.6301,0.3318,0.403
+hanya poutcome=success,1205.0,0.6896,0.7244,0.557,0.2166,0.7469

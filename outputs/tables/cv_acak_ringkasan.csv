@@ -1,0 +1,11 @@
+feature_set,model,pr_auc_mean,pr_auc_std,roc_auc_mean,roc_auc_std,recall_at_20_mean,recall_at_20_std,brier_mean,brier_std,fit_time_s_mean
+A_tanpa_makro,baseline_dummy,0.0637,0.0,0.5,0.0,0.2124,0.0144,0.0597,0.0,0.0486
+A_tanpa_makro,logistic_regression,0.2041,0.017,0.6681,0.0218,0.4238,0.0219,0.0556,0.0007,0.1476
+A_tanpa_makro,decision_tree,0.1693,0.0145,0.6578,0.0246,0.4138,0.0285,0.0559,0.0008,0.1108
+A_tanpa_makro,random_forest,0.2075,0.0155,0.6583,0.0149,0.4376,0.0362,0.0554,0.0006,2.1989
+A_tanpa_makro,hist_gradient_boosting,0.2022,0.016,0.6725,0.0136,0.4324,0.0289,0.0555,0.0007,1.1079
+B_dengan_makro,baseline_dummy,0.0637,0.0,0.5,0.0,0.2124,0.0144,0.0597,0.0,0.0564
+B_dengan_makro,logistic_regression,0.2062,0.018,0.6724,0.0226,0.4257,0.0303,0.0555,0.0007,0.1915
+B_dengan_makro,decision_tree,0.1813,0.0187,0.6703,0.0284,0.4219,0.0327,0.0555,0.0008,0.126
+B_dengan_makro,random_forest,0.2188,0.0105,0.6706,0.0142,0.4505,0.0213,0.0548,0.0005,2.022
+B_dengan_makro,hist_gradient_boosting,0.2146,0.0148,0.6823,0.0125,0.4438,0.0186,0.055,0.0006,1.066

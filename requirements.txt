@@ -1,0 +1,14 @@
+# Lingkungan yang dipakai untuk menghasilkan seluruh angka di laporan (Python 3.13.18).
+# Gunakan versi yang sama untuk hasil identik. Versi lain mungkin memberi selisih numerik kecil.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+
+# Hanya untuk menjalankan/mengekspor notebook (tidak diperlukan oleh `python -m src.run_all`):
+ipykernel==7.4.0
+jupyter_client==8.10.0
+nbformat==5.11.1
+nbconvert==7.18.0

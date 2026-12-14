@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "joblib": "1.6.0",
+  "seed": 42,
+  "data_file": "bank-additional-full.csv",
+  "data_sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+  "dijalankan_pada": "2026-12-12T22:00:31"
+}

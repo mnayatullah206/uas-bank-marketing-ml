@@ -1,0 +1,9 @@
+,age,job,education,contact,month,poutcome,pdays,previous,y_true,score
+5779,63,management,basic.4y,cellular,nov,failure,999,2,1,0.0178
+5859,53,admin.,university.degree,telephone,nov,failure,999,1,1,0.0179
+5857,32,admin.,university.degree,telephone,nov,failure,999,1,1,0.0187
+4699,26,admin.,university.degree,telephone,aug,failure,999,1,1,0.0198
+4588,28,unemployed,professional.course,telephone,aug,nonexistent,999,0,1,0.0199
+7360,35,admin.,university.degree,telephone,jul,failure,999,2,1,0.0202
+3957,40,blue-collar,professional.course,telephone,jun,failure,999,1,1,0.0214
+3944,32,technician,high.school,telephone,jun,failure,999,1,1,0.0215

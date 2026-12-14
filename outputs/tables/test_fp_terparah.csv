@@ -1,0 +1,9 @@
+,age,job,education,contact,month,poutcome,pdays,previous,y_true,score
+8103,23,student,high.school,cellular,oct,success,3,1,0,0.9706
+5364,74,retired,professional.course,cellular,oct,success,3,1,0,0.9611
+8062,65,retired,high.school,cellular,oct,success,3,1,0,0.9594
+8016,74,retired,university.degree,cellular,oct,success,3,2,0,0.9593
+5337,36,admin.,university.degree,cellular,oct,success,2,2,0,0.9559
+8081,25,student,high.school,cellular,oct,success,6,4,0,0.9529
+8000,81,retired,basic.4y,cellular,oct,success,3,2,0,0.9519
+5555,81,retired,university.degree,cellular,oct,success,6,1,0,0.9516
